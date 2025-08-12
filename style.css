@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #10131a;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+h1 {
+  margin-bottom: 90px;
+}
+
+p {
+  color: grey;
+  margin-top: 15%;
+}
+
+html {
+  font-family: sans-serif;
+}
+
+.card {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  background-color: #1f2024;
+  padding: 20px;
+  border-radius: 10px;
+  width: 1093px;
+  height: 238px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+.logo img {
+  width: 103px;
+  height: auto;
+}
+.logo {
+  margin-left: auto;
+}
+.trd img {
+  width: 10px;
+  height: auto;
+}
+.btc {
+  margin-top: 220px;
+  width: 18px;
+  margin-right: 0%;
+  margin-left: 25px;
+}
+.dinheiro {
+  margin-top: 220px;
+  margin-left: 5px;
+}
